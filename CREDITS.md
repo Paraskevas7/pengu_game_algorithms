@@ -9,8 +9,3 @@ Everything in this game is original or free to use:
 - **Algorithms** (BFS, DFS, quick sort): general computer-science knowledge, not protected by copyright. Pseudocode and explanations are written in our own words.
 - **Level layouts and text**: original.
 - **Capacitor** (only when you build the iOS/Android apps): MIT license, no attribution screen required.
-
-Before publishing:
-1. Put your name in `LICENSE` (replace `<YOUR NAME>`), or delete the file if you want to keep all rights reserved.
-2. Pick a name for the game that is not already a registered trademark in the stores you target (search the App Store, Google Play and your country's trademark register for "CS Penguins").
-3. For the app stores you also need a privacy policy URL. The game collects no personal data and stores only the player's stars on the device (localStorage).
